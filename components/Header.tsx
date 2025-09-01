@@ -19,7 +19,7 @@ const NavLink: React.FC<{
     <button
       onClick={onClick}
       className={`px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 ${
-        isActive ? 'text-primary bg-primary/10' : 'text-text-secondary hover:text-text-primary hover:bg-bg-light'
+        isActive ? 'text-primary bg-primary/10' : 'text-text-secondary hover:text-text-primary hover:bg-bg-lighter/60'
       }`}
     >
       {label}
@@ -37,15 +37,15 @@ const Header: React.FC<HeaderProps> = ({ currentView, setCurrentView }) => {
   ];
 
   return (
-    <header className="bg-bg-light/80 backdrop-blur-sm sticky top-0 z-50 border-b border-bg-lighter/20">
+    <header className="bg-bg-light/80 backdrop-blur-sm sticky top-0 z-50 border-b border-bg-lighter">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <LogoIcon className="h-9 w-9 text-primary" />
+              <LogoIcon className="h-8 w-8 text-primary" />
             </div>
             <div className="ml-3">
-                <h1 className="text-xl font-bold text-text-primary">HayaChain</h1>
+                <h1 className="text-xl font-bold text-text-primary">VoltLedger</h1>
             </div>
           </div>
           <div className="hidden md:block">

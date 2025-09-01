@@ -1,3 +1,4 @@
+
 import { Producer, GenerationBatch, Certificate, EnergySource, VerificationStatus, CertificateStatus, Transaction } from './types';
 
 export const PRODUCERS: Producer[] = [
@@ -25,16 +26,16 @@ export const CERTIFICATES: Certificate[] = [
 
 export const MOCK_TRANSACTIONS: Record<string, Transaction[]> = {
   'REC-IND-SOL-2024-0001': [
-    { txHash: '0xabc...123', timestamp: '2024-05-10 09:00 UTC', from: '0x000...000', to: 'AuraChain Mint', action: 'Certificate Minted' },
-    { txHash: '0xdef...456', timestamp: '2024-05-10 09:01 UTC', from: 'AuraChain Mint', to: '0x1a2b...c3d4', action: 'Initial Distribution' },
+    { txHash: '0xabc...123', timestamp: '2024-05-10 09:00 UTC', from: '0x000...000', to: 'VoltLedger Mint', action: 'Certificate Minted' },
+    { txHash: '0xdef...456', timestamp: '2024-05-10 09:01 UTC', from: 'VoltLedger Mint', to: '0x1a2b...c3d4', action: 'Initial Distribution' },
   ],
   'REC-IND-WND-2024-0002': [
-    { txHash: '0xghi...789', timestamp: '2024-05-11 11:30 UTC', from: '0x000...000', to: 'AuraChain Mint', action: 'Certificate Minted' },
-    { txHash: '0xjkl...012', timestamp: '2024-05-11 11:31 UTC', from: 'AuraChain Mint', to: '0x5e6f...g7h8', action: 'Initial Distribution' },
+    { txHash: '0xghi...789', timestamp: '2024-05-11 11:30 UTC', from: '0x000...000', to: 'VoltLedger Mint', action: 'Certificate Minted' },
+    { txHash: '0xjkl...012', timestamp: '2024-05-11 11:31 UTC', from: 'VoltLedger Mint', to: '0x5e6f...g7h8', action: 'Initial Distribution' },
   ],
   'REC-IND-SOL-2024-0003': [
-     { txHash: '0xmno...345', timestamp: '2024-05-10 09:00 UTC', from: '0x000...000', to: 'AuraChain Mint', action: 'Certificate Minted' },
-     { txHash: '0xpqr...678', timestamp: '2024-05-10 09:01 UTC', from: 'AuraChain Mint', to: '0x9i0j...k1l2', action: 'Initial Distribution' },
+     { txHash: '0xmno...345', timestamp: '2024-05-10 09:00 UTC', from: '0x000...000', to: 'VoltLedger Mint', action: 'Certificate Minted' },
+     { txHash: '0xpqr...678', timestamp: '2024-05-10 09:01 UTC', from: 'VoltLedger Mint', to: '0x9i0j...k1l2', action: 'Initial Distribution' },
      { txHash: '0xstu...901', timestamp: '2024-05-20 14:00 UTC', from: '0x9i0j...k1l2', to: '0x000...000', action: 'Certificate Retired' },
   ],
 };
